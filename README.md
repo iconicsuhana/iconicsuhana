@@ -6,7 +6,7 @@ Email Me 👉 ✉️ **iconicsuhana@gmail.com** For Collaboration/Project or Any
 - 🔭 **I’m currently working on:** Building projects and connections
 - 🌱 **I’m currently learning:** JavaScript 
 - 💬 **Ask me about:** Collaboration, Tech Support, building projects
-- 📫 **How to reach me:** Enter your email here
+- 📫 **How to reach me:** iconicsuhana@gmail.com
 - 😄 **Pronouns:** Iconic Suhana
 - ⚡ **Fun fact:** I hate errors :)
 ## 🌐 Socials:
